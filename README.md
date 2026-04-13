@@ -426,6 +426,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- [agentsvc-mcp](https://github.com/jakobautomation/agentsvc-mcp) - 20 pay-per-call utility tools for AI agents via x402 USDC micropayments on Base: screenshots, OCR, PDF generation, web scraping, weather, forex rates, crypto/stock prices, DNS, IP lookup, geocoding, translation, news search, and more. $0.001–$0.008 USDC per call, no API keys required.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
